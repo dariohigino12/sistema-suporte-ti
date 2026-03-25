@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Cadastro</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.card {
+    background: #111;
+    padding: 30px;
+    border-radius: 12px;
+    width: 320px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form { width: 100%; }
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 6px;
+    background: #333;
+    color: white;
+    text-align: center;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #43e97b;
+    border: none;
+    color: white;
+    border-radius: 6px;
+}
+
+a {
+    color: #38f9d7;
+    margin-top: 10px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+<h2>Cadastro</h2>
+
+<form method="POST" action="/cadastro">
+    <input type="text" name="nome" placeholder="Nome" required>
+    <input type="email" name="email" placeholder="E-mail" required>
+    <input type="password" name="senha" placeholder="Senha" required>
+    <button type="submit">Cadastrar</button>
+</form>
+
+<a href="/login">Voltar para login</a>
+</div>
+
+</body>
+</html>
